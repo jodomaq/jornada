@@ -1,0 +1,410 @@
+{
+  "Grupo 1": [
+    {
+      "clave": "A1",
+      "pregunta": "¿Cuál es la capital de México?",
+      "respuesta": "Ciudad de México (CDMX)"
+    },
+    {
+      "clave": "C1",
+      "pregunta": "¿En qué año se descubrió América?",
+      "respuesta": "1492"
+    },
+    {
+      "clave": "L1",
+      "pregunta": "Si 2 + 2 = 4, ¿cuánto es 4 + 4?",
+      "respuesta": "8"
+    },
+    {
+      "clave": "Q1",
+      "pregunta": "¿Cuál es el símbolo químico del agua?",
+      "respuesta": "H2O"
+    },
+    {
+      "clave": "Z1",
+      "pregunta": "¿Cuántos continentes hay en el mundo?",
+      "respuesta": "7 continentes: África, América, Asia, Europa, Oceanía, Antártida"
+    },
+    {
+      "clave": "A2",
+      "pregunta": "¿Quién pintó la Mona Lisa?",
+      "respuesta": "Leonardo da Vinci"
+    },
+    {
+      "clave": "C2",
+      "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
+      "respuesta": "Júpiter"
+    },
+    {
+      "clave": "L2",
+      "pregunta": "¿Cuántos lados tiene un hexágono?",
+      "respuesta": "6 lados"
+    },
+    {
+      "clave": "Q2",
+      "pregunta": "¿Qué gas respiramos para vivir?",
+      "respuesta": "Oxígeno (O2)"
+    },
+    {
+      "clave": "Z2",
+      "pregunta": "¿Cuál es el océano más grande?",
+      "respuesta": "Océano Pacífico"
+    },
+    {
+      "clave": "A3",
+      "pregunta": "¿Quién escribió 'Don Quijote de la Mancha'?",
+      "respuesta": "Miguel de Cervantes"
+    },
+    {
+      "clave": "C3",
+      "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?",
+      "respuesta": "1945"
+    },
+    {
+      "clave": "L3",
+      "pregunta": "¿Cuánto es 12 × 12?",
+      "respuesta": "144"
+    },
+    {
+      "clave": "Q3",
+      "pregunta": "¿Cuál es la fórmula del dióxido de carbono?",
+      "respuesta": "CO2"
+    },
+    {
+      "clave": "Z3",
+      "pregunta": "¿Cuál es el río más largo del mundo?",
+      "respuesta": "Río Nilo (o Amazonas según medición)"
+    },
+    {
+      "clave": "A4",
+      "pregunta": "¿Quién fue el primer presidente de México?",
+      "respuesta": "Guadalupe Victoria"
+    },
+    {
+      "clave": "C4",
+      "pregunta": "¿Cuántos colores tiene el arcoíris?",
+      "respuesta": "7 colores"
+    },
+    {
+      "clave": "L4",
+      "pregunta": "¿Cuántos grados tiene un triángulo?",
+      "respuesta": "180 grados"
+    },
+    {
+      "clave": "Q4",
+      "pregunta": "¿Qué es la fotosíntesis?",
+      "respuesta": "Proceso por el cual las plantas convierten luz solar en energía química"
+    },
+    {
+      "clave": "Z4",
+      "pregunta": "¿Cuál es la montaña más alta del mundo?",
+      "respuesta": "Monte Everest (8,849 metros)"
+    }
+  ],
+  "Grupo 2": [
+    {
+      "clave": "A1",
+      "pregunta": "¿Quién pintó 'La última cena'?",
+      "respuesta": "Leonardo da Vinci"
+    },
+    {
+      "clave": "C1",
+      "pregunta": "¿Cuál es el país más grande del mundo?",
+      "respuesta": "Rusia"
+    },
+    {
+      "clave": "L1",
+      "pregunta": "¿Cuál es la raíz cuadrada de 64?",
+      "respuesta": "8"
+    },
+    {
+      "clave": "Q1",
+      "pregunta": "¿Cuál es el elemento químico más abundante en el universo?",
+      "respuesta": "Hidrógeno (H)"
+    },
+    {
+      "clave": "Z1",
+      "pregunta": "¿Cuál es el desierto más grande del mundo?",
+      "respuesta": "Desierto del Sahara"
+    },
+    {
+      "clave": "A2",
+      "pregunta": "Pregunta ejemplo A2 Grupo 2",
+      "respuesta": "Respuesta ejemplo A2"
+    },
+    {
+      "clave": "C2",
+      "pregunta": "Pregunta ejemplo C2 Grupo 2",
+      "respuesta": "Respuesta ejemplo C2"
+    },
+    {
+      "clave": "L2",
+      "pregunta": "Pregunta ejemplo L2 Grupo 2",
+      "respuesta": "Respuesta ejemplo L2"
+    },
+    {
+      "clave": "Q2",
+      "pregunta": "Pregunta ejemplo Q2 Grupo 2",
+      "respuesta": "Respuesta ejemplo Q2"
+    },
+    {
+      "clave": "Z2",
+      "pregunta": "Pregunta ejemplo Z2 Grupo 2",
+      "respuesta": "Respuesta ejemplo Z2"
+    },
+    {
+      "clave": "A3",
+      "pregunta": "Pregunta ejemplo A3 Grupo 2",
+      "respuesta": "Respuesta ejemplo A3"
+    },
+    {
+      "clave": "C3",
+      "pregunta": "Pregunta ejemplo C3 Grupo 2",
+      "respuesta": "Respuesta ejemplo C3"
+    },
+    {
+      "clave": "L3",
+      "pregunta": "Pregunta ejemplo L3 Grupo 2",
+      "respuesta": "Respuesta ejemplo L3"
+    },
+    {
+      "clave": "Q3",
+      "pregunta": "Pregunta ejemplo Q3 Grupo 2",
+      "respuesta": "Respuesta ejemplo Q3"
+    },
+    {
+      "clave": "Z3",
+      "pregunta": "Pregunta ejemplo Z3 Grupo 2",
+      "respuesta": "Respuesta ejemplo Z3"
+    },
+    {
+      "clave": "A4",
+      "pregunta": "Pregunta ejemplo A4 Grupo 2",
+      "respuesta": "Respuesta ejemplo A4"
+    },
+    {
+      "clave": "C4",
+      "pregunta": "Pregunta ejemplo C4 Grupo 2",
+      "respuesta": "Respuesta ejemplo C4"
+    },
+    {
+      "clave": "L4",
+      "pregunta": "Pregunta ejemplo L4 Grupo 2",
+      "respuesta": "Respuesta ejemplo L4"
+    },
+    {
+      "clave": "Q4",
+      "pregunta": "Pregunta ejemplo Q4 Grupo 2",
+      "respuesta": "Respuesta ejemplo Q4"
+    },
+    {
+      "clave": "Z4",
+      "pregunta": "Pregunta ejemplo Z4 Grupo 2",
+      "respuesta": "Respuesta ejemplo Z4"
+    }
+  ],
+  "Grupo 3": [
+    {
+      "clave": "A1",
+      "pregunta": "Pregunta ejemplo A1 Grupo 3",
+      "respuesta": "Respuesta ejemplo A1"
+    },
+    {
+      "clave": "C1",
+      "pregunta": "Pregunta ejemplo C1 Grupo 3",
+      "respuesta": "Respuesta ejemplo C1"
+    },
+    {
+      "clave": "L1",
+      "pregunta": "Pregunta ejemplo L1 Grupo 3",
+      "respuesta": "Respuesta ejemplo L1"
+    },
+    {
+      "clave": "Q1",
+      "pregunta": "Pregunta ejemplo Q1 Grupo 3",
+      "respuesta": "Respuesta ejemplo Q1"
+    },
+    {
+      "clave": "Z1",
+      "pregunta": "Pregunta ejemplo Z1 Grupo 3",
+      "respuesta": "Respuesta ejemplo Z1"
+    },
+    {
+      "clave": "A2",
+      "pregunta": "Pregunta ejemplo A2 Grupo 3",
+      "respuesta": "Respuesta ejemplo A2"
+    },
+    {
+      "clave": "C2",
+      "pregunta": "Pregunta ejemplo C2 Grupo 3",
+      "respuesta": "Respuesta ejemplo C2"
+    },
+    {
+      "clave": "L2",
+      "pregunta": "Pregunta ejemplo L2 Grupo 3",
+      "respuesta": "Respuesta ejemplo L2"
+    },
+    {
+      "clave": "Q2",
+      "pregunta": "Pregunta ejemplo Q2 Grupo 3",
+      "respuesta": "Respuesta ejemplo Q2"
+    },
+    {
+      "clave": "Z2",
+      "pregunta": "Pregunta ejemplo Z2 Grupo 3",
+      "respuesta": "Respuesta ejemplo Z2"
+    },
+    {
+      "clave": "A3",
+      "pregunta": "Pregunta ejemplo A3 Grupo 3",
+      "respuesta": "Respuesta ejemplo A3"
+    },
+    {
+      "clave": "C3",
+      "pregunta": "Pregunta ejemplo C3 Grupo 3",
+      "respuesta": "Respuesta ejemplo C3"
+    },
+    {
+      "clave": "L3",
+      "pregunta": "Pregunta ejemplo L3 Grupo 3",
+      "respuesta": "Respuesta ejemplo L3"
+    },
+    {
+      "clave": "Q3",
+      "pregunta": "Pregunta ejemplo Q3 Grupo 3",
+      "respuesta": "Respuesta ejemplo Q3"
+    },
+    {
+      "clave": "Z3",
+      "pregunta": "Pregunta ejemplo Z3 Grupo 3",
+      "respuesta": "Respuesta ejemplo Z3"
+    },
+    {
+      "clave": "A4",
+      "pregunta": "Pregunta ejemplo A4 Grupo 3",
+      "respuesta": "Respuesta ejemplo A4"
+    },
+    {
+      "clave": "C4",
+      "pregunta": "Pregunta ejemplo C4 Grupo 3",
+      "respuesta": "Respuesta ejemplo C4"
+    },
+    {
+      "clave": "L4",
+      "pregunta": "Pregunta ejemplo L4 Grupo 3",
+      "respuesta": "Respuesta ejemplo L4"
+    },
+    {
+      "clave": "Q4",
+      "pregunta": "Pregunta ejemplo Q4 Grupo 3",
+      "respuesta": "Respuesta ejemplo Q4"
+    },
+    {
+      "clave": "Z4",
+      "pregunta": "Pregunta ejemplo Z4 Grupo 3",
+      "respuesta": "Respuesta ejemplo Z4"
+    }
+  ],
+  "Final": [
+    {
+      "clave": "A1",
+      "pregunta": "Pregunta FINAL A1",
+      "respuesta": "Respuesta FINAL A1"
+    },
+    {
+      "clave": "C1",
+      "pregunta": "Pregunta FINAL C1",
+      "respuesta": "Respuesta FINAL C1"
+    },
+    {
+      "clave": "L1",
+      "pregunta": "Pregunta FINAL L1",
+      "respuesta": "Respuesta FINAL L1"
+    },
+    {
+      "clave": "Q1",
+      "pregunta": "Pregunta FINAL Q1",
+      "respuesta": "Respuesta FINAL Q1"
+    },
+    {
+      "clave": "Z1",
+      "pregunta": "Pregunta FINAL Z1",
+      "respuesta": "Respuesta FINAL Z1"
+    },
+    {
+      "clave": "A2",
+      "pregunta": "Pregunta FINAL A2",
+      "respuesta": "Respuesta FINAL A2"
+    },
+    {
+      "clave": "C2",
+      "pregunta": "Pregunta FINAL C2",
+      "respuesta": "Respuesta FINAL C2"
+    },
+    {
+      "clave": "L2",
+      "pregunta": "Pregunta FINAL L2",
+      "respuesta": "Respuesta FINAL L2"
+    },
+    {
+      "clave": "Q2",
+      "pregunta": "Pregunta FINAL Q2",
+      "respuesta": "Respuesta FINAL Q2"
+    },
+    {
+      "clave": "Z2",
+      "pregunta": "Pregunta FINAL Z2",
+      "respuesta": "Respuesta FINAL Z2"
+    },
+    {
+      "clave": "A3",
+      "pregunta": "Pregunta FINAL A3",
+      "respuesta": "Respuesta FINAL A3"
+    },
+    {
+      "clave": "C3",
+      "pregunta": "Pregunta FINAL C3",
+      "respuesta": "Respuesta FINAL C3"
+    },
+    {
+      "clave": "L3",
+      "pregunta": "Pregunta FINAL L3",
+      "respuesta": "Respuesta FINAL L3"
+    },
+    {
+      "clave": "Q3",
+      "pregunta": "Pregunta FINAL Q3",
+      "respuesta": "Respuesta FINAL Q3"
+    },
+    {
+      "clave": "Z3",
+      "pregunta": "Pregunta FINAL Z3",
+      "respuesta": "Respuesta FINAL Z3"
+    },
+    {
+      "clave": "A4",
+      "pregunta": "Pregunta FINAL A4",
+      "respuesta": "Respuesta FINAL A4"
+    },
+    {
+      "clave": "C4",
+      "pregunta": "Pregunta FINAL C4",
+      "respuesta": "Respuesta FINAL C4"
+    },
+    {
+      "clave": "L4",
+      "pregunta": "Pregunta FINAL L4",
+      "respuesta": "Respuesta FINAL L4"
+    },
+    {
+      "clave": "Q4",
+      "pregunta": "Pregunta FINAL Q4",
+      "respuesta": "Respuesta FINAL Q4"
+    },
+    {
+      "clave": "Z4",
+      "pregunta": "Pregunta FINAL Z4",
+      "respuesta": "Respuesta FINAL Z4"
+    }
+  ]
+}

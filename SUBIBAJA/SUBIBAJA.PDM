@@ -1,0 +1,212 @@
+[Root]
+Most Recent Package=subeybaja
+
+
+[Package|Instalacion 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\SUBIBAJA\Paquete
+
+[Package|Instalacion 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Instalacion 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Instalacion 1|Files Found]
+
+[Package|Instalacion 1|Files Released]
+
+[Package|Instalacion 1|Missing Dependency Information]
+
+[Package|Instalacion 1|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|Instalacion 1|Files Added]
+C:\SUBIBAJA\log.txt=
+C:\SUBIBAJA\afirmativo.wav=
+C:\SUBIBAJA\negativo.wav=
+
+[Package|Instalacion 1|Files Removed]
+
+[Package|Instalacion 1|Files In Project]
+C:\SUBIBAJA\SUBIBAJA.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\vb6es.dll=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\WINDOWS\system32\msvcrt.dll=Yes
+C:\WINDOWS\system32\scrrnes.dll=Yes
+C:\WINDOWS\system32\MCI32.OCX=Yes
+C:\WINDOWS\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\SUBIBAJA\log.txt=Yes
+C:\SUBIBAJA\afirmativo.wav=Yes
+C:\SUBIBAJA\negativo.wav=Yes
+
+[Package|Instalacion 1|Configure Registry Files]
+Applicable=No
+
+[Package|Instalacion 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalacion 1|Install Locations]
+C:\SUBIBAJA\SUBIBAJA.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vb6es.dll=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcrt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\scrrnes.dll=$(WinSysPath)
+C:\WINDOWS\system32\MCI32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\SUBIBAJA\log.txt=$(AppPath)
+C:\SUBIBAJA\afirmativo.wav=$(AppPath)
+C:\SUBIBAJA\negativo.wav=$(AppPath)
+
+[Package|Instalacion 1|Configure Shared Files]
+Applicable=Yes
+C:\SUBIBAJA\SUBIBAJA.exe=No
+C:\SUBIBAJA\log.txt=No
+C:\SUBIBAJA\afirmativo.wav=No
+C:\SUBIBAJA\negativo.wav=No
+
+[Package|Instalacion 1|Distribution]
+Type=single
+Size=
+Title=SUBE Y BAJA
+
+[Package|Instalacion 1|IconGroups]
+Group0=XV JORNADA ACADEMICA
+PrivateGroup0=Falso
+Parent0=$(Programs)
+
+[Package|Instalacion 1|XV JORNADA ACADEMICA]
+Icon1=SUBIBAJA.exe
+Title1=SUBE Y BAJA
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalacion 1|Package]
+PackageFolder=C:\SUBIBAJA\Paquete
+ProjectFolder=C:\SUBIBAJA
+ServerSideCab=
+File1=C:\SUBIBAJA\Paquete\setup.exe
+File2=C:\SUBIBAJA\Paquete\Setup.Lst
+File3=C:\SUBIBAJA\Paquete\SUBIBAJA.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|subeybaja|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\SUBIBAJA\Paquete
+
+[Package|subeybaja|Configure DAO ISAMs]
+Applicable=No
+
+[Package|subeybaja|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|subeybaja|Files Found]
+
+[Package|subeybaja|Files Released]
+
+[Package|subeybaja|Missing Dependency Information]
+
+[Package|subeybaja|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|subeybaja|Files Added]
+
+[Package|subeybaja|Files Removed]
+
+[Package|subeybaja|Files In Project]
+C:\SUBIBAJA\SUBIBAJA.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\WINDOWS\system32\msvcrt.dll=Yes
+C:\WINDOWS\system32\scrrnes.dll=Yes
+C:\WINDOWS\system32\MCI32.OCX=Yes
+C:\WINDOWS\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|subeybaja|Configure Registry Files]
+Applicable=No
+
+[Package|subeybaja|Configure Remote Servers]
+Applicable=No
+
+[Package|subeybaja|Install Locations]
+C:\SUBIBAJA\SUBIBAJA.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcrt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\scrrnes.dll=$(WinSysPath)
+C:\WINDOWS\system32\MCI32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|subeybaja|Configure Shared Files]
+Applicable=Yes
+C:\SUBIBAJA\SUBIBAJA.exe=Yes
+
+[Package|subeybaja|Distribution]
+Type=single
+Size=
+Title=SUBEYBAJA
+
+[Package|subeybaja|IconGroups]
+Group0=Jornada XV
+PrivateGroup0=Falso
+Parent0=$(Programs)
+
+[Package|subeybaja|Jornada XV]
+Icon1=SUBIBAJA.exe
+Title1=SUBEYBAJA
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|subeybaja|Package]
+PackageFolder=C:\SUBIBAJA\Paquete
+ProjectFolder=C:\SUBIBAJA
+ServerSideCab=
+File1=C:\SUBIBAJA\Paquete\setup.exe
+File2=C:\SUBIBAJA\Paquete\Setup.Lst
+File3=C:\SUBIBAJA\Paquete\SUBIBAJA.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
